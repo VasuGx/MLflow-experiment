@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Internship/experiment/MLflow-experiment/mlruns/645662872633982802/2da7cb7cbfd44c898766c5d526f0f508/artifacts
+end_time: 1756800734637
+entry_point_name: ''
+experiment_id: '645662872633982802'
+lifecycle_stage: active
+run_id: 2da7cb7cbfd44c898766c5d526f0f508
+run_name: nimble-goose-996
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756800734272
+status: 3
+tags: []
+user_id: User

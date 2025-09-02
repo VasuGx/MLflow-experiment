@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Internship/experiment/MLflow-experiment/mlruns/645662872633982802/d5de208eb9ae42d38b44141498125383/artifacts
+end_time: 1756807669756
+entry_point_name: ''
+experiment_id: '645662872633982802'
+lifecycle_stage: active
+run_id: d5de208eb9ae42d38b44141498125383
+run_name: blushing-skink-299
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756807668262
+status: 3
+tags: []
+user_id: User

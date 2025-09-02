@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Internship/experiment/MLflow-experiment/mlruns/185980633462014157/d2ab87a9139643519bd814f31efca67b/artifacts
+end_time: 1756809254281
+entry_point_name: ''
+experiment_id: '185980633462014157'
+lifecycle_stage: active
+run_id: d2ab87a9139643519bd814f31efca67b
+run_name: Bullet Point Summary
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756809253446
+status: 3
+tags: []
+user_id: User

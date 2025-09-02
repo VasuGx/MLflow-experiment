@@ -1,0 +1,32 @@
+{
+    "id": "chatcmpl-b4394c4d-694a-4715-8759-5a9658cfce34",
+    "choices": [
+        {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+                "content": "India, a land with a rich history and diverse culture, has evolved from ancient civilizations and empires, such as the Mauryas, Guptas, and Mughals, to a modern democratic nation, weaving together traditions, technological advancements, and cultural exchanges, and continuing to unfold as a complex and dynamic saga of over a billion people, shaped by its resilience, innovation, and the struggle for independence led by figures like Mahatma Gandhi.",
+                "role": "assistant"
+            }
+        }
+    ],
+    "created": 1756809256,
+    "model": "llama-3.3-70b-versatile",
+    "object": "chat.completion",
+    "system_fingerprint": "fp_6507bcfb6f",
+    "usage": {
+        "completion_tokens": 92,
+        "prompt_tokens": 399,
+        "total_tokens": 491,
+        "completion_time": 0.348312954,
+        "prompt_time": 0.044235462,
+        "queue_time": 0.068654048,
+        "total_time": 0.392548416
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+        "id": "req_01k44zvpqtfzd83vk9a24t2d1y"
+    },
+    "service_tier": "on_demand"
+}

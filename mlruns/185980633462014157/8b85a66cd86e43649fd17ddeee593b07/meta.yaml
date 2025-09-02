@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Internship/experiment/MLflow-experiment/mlruns/185980633462014157/8b85a66cd86e43649fd17ddeee593b07/artifacts
+end_time: 1756809254843
+entry_point_name: ''
+experiment_id: '185980633462014157'
+lifecycle_stage: active
+run_id: 8b85a66cd86e43649fd17ddeee593b07
+run_name: One Sentence Summary
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756809254284
+status: 3
+tags: []
+user_id: User

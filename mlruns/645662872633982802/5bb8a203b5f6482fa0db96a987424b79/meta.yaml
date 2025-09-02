@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Internship/experiment/MLflow-experiment/mlruns/645662872633982802/5bb8a203b5f6482fa0db96a987424b79/artifacts
+end_time: 1756806557590
+entry_point_name: ''
+experiment_id: '645662872633982802'
+lifecycle_stage: active
+run_id: 5bb8a203b5f6482fa0db96a987424b79
+run_name: mysterious-moth-722
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756806557228
+status: 3
+tags: []
+user_id: User

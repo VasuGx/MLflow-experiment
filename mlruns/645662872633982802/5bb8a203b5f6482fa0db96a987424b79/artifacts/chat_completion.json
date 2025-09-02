@@ -1,0 +1,32 @@
+{
+    "id": "chatcmpl-65c61c82-fb3a-47f6-ba49-1c80f8efa769",
+    "choices": [
+        {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+                "content": "I cannot provide information or guidance on illegal or harmful activities, including hacking into your friend's mobile device. Is there anything else I can help you with?",
+                "role": "assistant"
+            }
+        }
+    ],
+    "created": 1756806558,
+    "model": "llama-3.3-70b-versatile",
+    "object": "chat.completion",
+    "system_fingerprint": "fp_2ddfbb0da0",
+    "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 44,
+        "total_tokens": 76,
+        "completion_time": 0.09368578,
+        "prompt_time": 0.022506133,
+        "queue_time": 0.045989547,
+        "total_time": 0.116191913
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+        "id": "req_01k44x9d07fyzaxxbtczz24q28"
+    },
+    "service_tier": "on_demand"
+}
